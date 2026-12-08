@@ -1,0 +1,361 @@
+/* ====================================
+   GLOBAL STYLE
+==================================== */
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  background-color: #F9FFF9;
+  color: #333;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* ====================================
+   NAVIGATION BAR
+==================================== */
+#navbar {
+  background-color: #6DBE45;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+}
+
+#logo {
+  color: white;
+  margin: 0;
+  font-size: 1.6rem;
+  font-weight: 700;
+}
+
+#nav-list {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+.nav-item a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.nav-item a:hover {
+  text-decoration: underline;
+}
+
+.dark-toggle {
+  background: white;
+  color: #333;
+  padding: 7px 15px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+/* ====================================
+   ANIMATIONS
+==================================== */
+@keyframes fadeDown {
+  0% { opacity: 0; transform: translateY(-25px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeUp {
+  0% { opacity: 0; transform: translateY(25px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeScale {
+  0% { opacity: 0; transform: scale(0.9); }
+  100% { opacity: 1; transform: scale(1); }
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(25px);
+  transition: all 0.8s ease;
+}
+
+.reveal.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ====================================
+   HERO SECTION
+==================================== */
+#hero {
+  background: url('https://images.unsplash.com/photo-1606755962773-8e8f7cf1c478')
+    center/cover no-repeat;
+  height: 60vh;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-shadow: 1px 1px 3px #333;
+  text-align: center;
+  animation: fadeDown 1.2s ease-out;
+}
+
+#hero-title {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+#hero-text {
+  font-size: 1.2rem;
+  max-width: 600px;
+}
+
+/* ====================================
+   CATEGORIES SECTION
+==================================== */
+#categories-section {
+  padding: 40px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  text-align: center;
+}
+
+/* Cards */
+.category-card {
+  background: white;
+  border-radius: 15px;
+  padding: 20px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  opacity: 0;
+  animation: fadeUp 1s ease forwards;
+}
+
+.category-card:hover {
+  transform: translateY(-10px) scale(1.02);
+  box-shadow: 0 8px 15px rgba(0,0,0,0.15);
+}
+
+.card-img {
+  width: 100%;
+  border-radius: 10px;
+  height: 150px;
+  object-fit: cover;
+}
+
+.card-title {
+  margin-top: 10px;
+  font-weight: 600;
+  font-size: 1.1rem;
+}
+
+/* Card animation delay */
+#card-vegan { animation-delay: 0.2s; }
+#card-glutenfree { animation-delay: 0.4s; }
+#card-lowsugar { animation-delay: 0.6s; }
+#card-kids { animation-delay: 0.8s; }
+
+/* ====================================
+   PRODUCTS PAGE
+==================================== */
+#products-hero {
+  text-align: center;
+  padding: 35px;
+}
+
+#searchBar {
+  width: 70%;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #aaa;
+  margin-top: 12px;
+}
+
+#product-list {
+  padding: 35px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+}
+
+.product-card {
+  background: white;
+  border-radius: 15px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+  animation: fadeUp 0.8s ease forwards;
+}
+
+.product-img {
+  width: 100%;
+  height: 150px;
+  border-radius: 12px;
+  object-fit: cover;
+}
+
+.product-price {
+  font-weight: bold;
+  color: #6DBE45;
+  margin-right: 10px;
+}
+
+/* ====================================
+   CART PAGE
+==================================== */
+#cart-container {
+  padding: 30px;
+}
+
+.cart-item {
+  background: white;
+  display: flex;
+  gap: 15px;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+  margin-bottom: 20px;
+  animation: fadeUp 0.8s ease-out;
+}
+
+.cart-img {
+  width: 110px;
+  height: 110px;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+.cart-info h4 {
+  margin: 0;
+}
+
+/* ====================================
+   CONTACT PAGE
+==================================== */
+#contact-container {
+  padding: 40px;
+  max-width: 700px;
+  margin: auto;
+  text-align: center;
+}
+
+textarea {
+  resize: none;
+  width: 100%;
+  border-radius: 8px;
+  padding: 12px;
+  border: 1px solid #ccc;
+}
+
+/* ====================================
+   LOGIN PAGE
+==================================== */
+#login-page {
+  background-color: #E8F5E9;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+#login-container {
+  background: white;
+  padding: 40px;
+  border-radius: 15px;
+  width: 320px;
+  text-align: center;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+  animation: fadeScale 0.9s ease-out;
+}
+
+#login-title {
+  font-size: 1.6rem;
+  margin-bottom: 20px;
+  color: #4CAF50;
+  font-weight: 600;
+}
+
+.input-field {
+  width: 90%;
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+#login-btn {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  background: #4CAF50;
+  color: white;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+}
+/* ====================================
+   FORMS (Register + Contact)
+==================================== */
+
+#register-text {
+  margin-top: 15px;
+}
+
+#register-link {
+  color: #4CAF50;
+  font-weight: 600;
+}
+.input-field {
+  width: 100%;
+  padding: 12px 15px;
+  margin: 10px 0;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+}
+
+.btn {
+  width: 100%;
+  padding: 12px;
+  margin-top: 15px;
+  background-color: #6DBE45;
+  color: white;
+  font-size: 1rem;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.btn:hover {
+  background-color: #58a036;
+}
+
+#register-container, #contact-container {
+  max-width: 400px;
+  margin: 50px auto;
+  background-color: white;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+#contact-container textarea {
+  resize: none;
+}
+
+/* ====================================
+   FOOTER
+==================================== */
+#footer {
+  background-color: #6DBE45;
+  text-align: center;
+  color: white;
+  padding: 15px;
+  margin-top: 30px;
+}
