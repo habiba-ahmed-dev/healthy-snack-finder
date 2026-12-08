@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Your Cart</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body id="cart-page">
+
+<nav id="navbar">
+  <h1 id="logo">Healthy Snack Finder</h1>
+  <ul id="nav-list">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="products.html">Products</a></li>
+    <li><a href="cart.html">Cart</a></li>
+    <li><a href="contact.html">Contact</a></li>
+    <li><a href="register.html">Register</a></li>
+    <li><a href="login.html">Login</a></li>
+    <li><button class="dark-toggle" onclick="toggleDarkMode()">Dark</button></li>
+  </ul>
+</nav>
+
+<section id="cart-container" class="reveal">
+  <h2>Your Cart 🛒</h2>
+
+  <div id="cart-items"></div>
+
+  <p id="cart-empty">Your cart is empty 😢</p>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
