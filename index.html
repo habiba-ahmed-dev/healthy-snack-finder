@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Healthy Snack Finder</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="home-page">
+
+  <nav id="navbar">
+    <h1 id="logo">Healthy Snack Finder</h1>
+    <ul id="nav-list">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="products.html">Products</a></li>
+      <li><a href="cart.html">Cart</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="register.html">Register</a></li>
+      <li><a href="login.html">Login</a></li>
+      <li><button class="dark-toggle" onclick="toggleDarkMode()">Dark</button></li>
+    </ul>
+  </nav>
+
+  <section id="hero" class="reveal">
+    <h2 id="hero-title">Discover Healthy, Delicious Snacks 🍪</h2>
+    <p id="hero-text">Find snacks that fit your lifestyle — tasty, quick, and guilt-free!</p>
+  </section>
+
+  <section id="categories-section" class="reveal">
+    <a href="products.html?filter=vegan" id="card-vegan" class="category-card">
+      <img class="card-img" src="https://images.unsplash.com/photo-1502741338009-cac2772e18bc" />
+      <h3 class="card-title">Vegan Snacks 🌱</h3>
+    </a>
+
+    <a href="products.html?filter=gluten" id="card-glutenfree" class="category-card">
+      <img class="card-img" src="https://images.unsplash.com/photo-1511690743698-d9d85f2fbf38" />
+      <h3 class="card-title">Gluten Free 🍞🚫</h3>
+    </a>
+
+    <a href="products.html?filter=sugar" id="card-lowsugar" class="category-card">
+      <img class="card-img" src="https://images.unsplash.com/photo-1524182576065-8a26f1e59c31" />
+      <h3 class="card-title">Low Sugar 🍫</h3>
+    </a>
+
+    <a href="products.html?filter=kids" id="card-kids" class="category-card">
+      <img class="card-img" src="https://images.unsplash.com/photo-1504754524776-8f4f37790ca0" />
+      <h3 class="card-title">Kids Friendly 🍩</h3>
+    </a>
+  </section>
+
+  <footer id="footer">
+    <p>© 2025 Healthy Snack Finder — Eat Smart, Live Better</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
